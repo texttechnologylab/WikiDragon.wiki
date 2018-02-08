@@ -13,10 +13,9 @@ WikiDragon is a Java framework to build and work on Wikimedia Wikis offline. The
 * Your resulting directory structure should look something like this:
   * xowa_linux
     * bin
-* * * user
-* * * user
-* * * readme.txt
-* * * xowa_linux_64.jar
-* * * xowa_linux_64.sh
+    * user
+    * readme.txt
+    * xowa_linux_64.jar
+    * xowa_linux_64.sh
 * Build the project using maven in your favourite Java IDE
 
