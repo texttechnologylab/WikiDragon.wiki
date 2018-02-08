@@ -12,7 +12,7 @@ WikiDragon is a Java framework to build and work on Wikimedia Wikis offline. The
 * Download [http://xowa.org/home/wiki/Help/Download_XOWA.html XOWA] and unzip it into the xowa_win/xowa_linux/xowa_maxc directory
 * Your resulting directory structure should look something like this:
   * xowa_linux
-* * * bin
+    * bin
 * * * user
 * * * user
 * * * readme.txt
